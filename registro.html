@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Seu espaço pessoal para registros.">
+  <title>Seu registro — On</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="registro.js" defer></script>
+</head>
+<body class="record-page">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <main class="record-shell">
+    <header class="record-header">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> voltar</a>
+      <p class="record-wordmark">ON <span>/ REGISTRO</span></p>
+    </header>
+
+    <section class="record-content" aria-labelledby="record-title">
+      <h1 class="record-title" id="record-title">Seu registro</h1>
+
+      <div class="date-label">
+        <span class="date-label-caption">DATA DO REGISTRO</span>
+        <time id="today-date"></time>
+      </div>
+
+      <form class="entry-form" id="entry-form">
+        <div class="entry-fields">
+          <div class="entry-field">
+            <label for="entry-name">Nome do registro</label>
+            <input id="entry-name" type="text" maxlength="80" placeholder="Ex.: Ideias, trabalho..." required>
+          </div>
+          <div class="entry-field">
+            <label for="entry-text">Conteúdo do registro</label>
+            <textarea id="entry-text" maxlength="3000" placeholder="Escreva aqui..." required></textarea>
+          </div>
+        </div>
+        <div class="entry-form-footer">
+          <span class="character-count" id="character-count">0 / 3000</span>
+          <div class="entry-form-actions">
+            <button class="reset-entry" id="reset-entry" type="button" hidden>Novo registro</button>
+            <button class="save-entry" id="save-entry" type="submit"><span id="save-entry-label">Salvar registro</span><span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </form>
+
+      <p class="save-feedback" id="save-feedback" role="status" aria-live="polite"></p>
+
+      <section class="entry-history" aria-labelledby="history-title">
+        <div class="history-heading">
+          <h2 id="history-title">Registros anteriores</h2>
+          <span id="entry-count">0 registros</span>
+        </div>
+        <div class="entry-list" id="entry-list"></div>
+      </section>
+
+      <p class="storage-note">Salvo neste navegador.</p>
+    </section>
+
+    <footer class="record-footer"><span>ON</span><span class="footer-divider" aria-hidden="true"></span><span>SEU ESPAÇO</span></footer>
+  </main>
+</body>
+</html>
