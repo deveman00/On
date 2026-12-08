@@ -5,9 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b12">
   <meta name="description" content="On — um novo começo está a caminho.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <title>On — em desenvolvimento</title>
-  <link rel="stylesheet" href="style.css?v=b7cd115f">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css?v=pwa-v1">
   <script src="scripts.js" defer></script>
+  <script src="pwa.js" defer></script>
 </head>
 <body>
   <main class="landing" id="landing">
@@ -38,7 +44,19 @@
       </a>
     </section>
 
+    <button class="install-app" id="install-app" type="button" hidden>Instalar On</button>
+
     <footer class="footer"><span>ON</span><span class="footer-divider" aria-hidden="true"></span><span>EM BREVE</span></footer>
   </main>
+
+  <dialog class="install-guide" id="install-guide" aria-labelledby="install-guide-title">
+    <p class="eyebrow"><span class="eyebrow-line"></span> ON / INSTALAR</p>
+    <h2 id="install-guide-title">Adicionar à Tela de Início</h2>
+    <ol>
+      <li>No Safari, toque em <strong>Compartilhar</strong>.</li>
+      <li>Escolha <strong>Adicionar à Tela de Início</strong>.</li>
+    </ol>
+    <button class="install-guide-close" id="install-guide-close" type="button">Entendi</button>
+  </dialog>
 </body>
 </html>
